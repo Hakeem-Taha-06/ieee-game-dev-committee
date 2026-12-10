@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://btkgbvuq3jsg7"]
 
 [ext_resource type="PackedScene" uid="uid://bi4b1aamgstsc" path="res://Scenes/player.tscn" id="1_k5f4k"]
-[ext_resource type="Texture2D" uid="uid://g8fix8ao1c7u" path="res://Assets/Tilesets/Floor.png" id="2_k5f4k"]
-[ext_resource type="Texture2D" uid="uid://b4senx0kqq72p" path="res://Assets/Tilesets/Walls.png" id="3_6phgx"]
+[ext_resource type="Texture2D" uid="uid://g8fix8ao1c7u" path="res://assets/Tilesets/Floor.png" id="2_k5f4k"]
+[ext_resource type="Texture2D" uid="uid://b4senx0kqq72p" path="res://assets/Tilesets/Walls.png" id="3_6phgx"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6phgx"]
 texture = ExtResource("2_k5f4k")
@@ -601,7 +601,7 @@ tile_map_data = PackedByteArray("AAD6//v/AAABAAUAAAD6//z/AAABAAYAAAD6//3/AAABAAY
 tile_set = SubResource("TileSet_felse")
 
 [node name="Player" parent="." unique_id=338895078 instance=ExtResource("1_k5f4k")]
-position = Vector2(-475, 0)
+position = Vector2(-416, 80)
 metadata/_edit_group_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1743772453]
