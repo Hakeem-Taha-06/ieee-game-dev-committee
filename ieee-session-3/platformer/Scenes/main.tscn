@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c8pg7vwukmpo"]
+
+[ext_resource type="Script" uid="uid://c33m4xw223tq2" path="res://Scripts/main.gd" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://ws3qjq0tmhy4" path="res://Scenes/snail.tscn" id="2_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://4n25m82h00nx" path="res://Scenes/Levels/Level1.tscn" id="3_8gbba"]
+
+[node name="Main" type="Node2D" unique_id=1368199344]
+position = Vector2(587, 317)
+script = ExtResource("1_8gbba")
+
+[node name="LevelRoot" parent="." unique_id=265096742 instance=ExtResource("3_8gbba")]
+position = Vector2(-588, -316)
+
+[node name="Enemy" type="Node2D" parent="." unique_id=643834133]
+
+[node name="Snail" parent="Enemy" unique_id=274719949 instance=ExtResource("2_bo1nx")]
+position = Vector2(5, 332)
+
+[node name="Snail2" parent="Enemy" unique_id=102554273 instance=ExtResource("2_bo1nx")]
+position = Vector2(482, 332)
