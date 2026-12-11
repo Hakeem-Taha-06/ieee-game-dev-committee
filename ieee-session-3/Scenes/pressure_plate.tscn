@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d08a5bvxsfr8g"]
+
+[ext_resource type="Script" uid="uid://def1w2rorhnei" path="res://Scripts/pressure_plate.gd" id="1_u55f7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_felse"]
+size = Vector2(64, 64)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_winxc"]
+
+[node name="PressurePlate" type="Area2D" unique_id=874132325]
+script = ExtResource("1_u55f7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=354639312]
+shape = SubResource("RectangleShape2D_felse")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1870743920]
+scale = Vector2(64, 64)
+texture = SubResource("PlaceholderTexture2D_winxc")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://drl8g5s5jpmbu"]
+
+[ext_resource type="Script" uid="uid://dqxdbj1mswbul" path="res://Scripts/finish_area.gd" id="1_nv31h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_felse"]
+size = Vector2(48, 48)
+
+[node name="FinishArea" type="Area2D" unique_id=1496628752]
+script = ExtResource("1_nv31h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=461045280]
+shape = SubResource("RectangleShape2D_felse")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

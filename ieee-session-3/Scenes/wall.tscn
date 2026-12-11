@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dcsckfecn8qex"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_felse"]
+size = Vector2(40, 100)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_oh6kn"]
+
+[node name="Wall" type="StaticBody2D" unique_id=600188250]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=253804923]
+shape = SubResource("RectangleShape2D_felse")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2085878293]
+position = Vector2(9.536743e-07, -1.9073486e-06)
+scale = Vector2(39.999996, 100.00001)
+texture = SubResource("PlaceholderTexture2D_oh6kn")
